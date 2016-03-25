@@ -4,16 +4,18 @@ Worrell is an finance related program for analyzing various securities via one o
 ## Roadmap
 Here are some of the items the project would like to accomplish.
 
-### Yahoo! Finance Command Line Single Quote
+### Yahoo! Finance Command Line Single Quote (v0.2.0)
 Be able to specify a Yahoo! Finance symbol and return a single quote for the security.  Once the quote has been provided, the application would end.
 
-### Yahoo! Finance Command Line Continuous Quotes
+### Additional Market Feeds (v0.2.0)
+It would be great if you could use IB Gateway or Google Finance as the quote source.
+
+### Yahoo! Finance Command Line Continuous Quotes (v0.4.0)
 Be able to specify a Yahoo! Finance symbol and return a series of quotes at one, two, or even 5 second intervals for the security.  The end user would need to press CTRL+C to end the quote stream.
 
-### JavaFX Integration
+### JavaFX Integration (v0.6.0)
 I Would really like to have these quotes in a nice UI to facilitate something like charting in the future.
 
-### Additional Market Feeds
-It would be great if you could use IB Gateway or Google Finance as the quote source.
+
 
 
