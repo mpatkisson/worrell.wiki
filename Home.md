@@ -7,7 +7,7 @@ Here are some of the items the project would like to accomplish.
 ### Yahoo! Finance Command Line Single Quote (v0.2.0)
 Be able to specify a Yahoo! Finance symbol and return a single quote for the security.  Once the quote has been provided, the application would end.
 
-### Config Options
+### Config Options (v0.2.0)
 Give the user a way to persist CLI configuration via a dotfile or something similar.
 
 ### Additional Market Feeds (v0.2.0)
